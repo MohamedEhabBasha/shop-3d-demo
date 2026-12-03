@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="body" x1="0" x2="1">
+      <stop offset="0" stop-color="#C81E24"/><stop offset=".45" stop-color="#E8383C"/><stop offset="1" stop-color="#B0161C"/>
+    </linearGradient>
+  </defs>
+  <!-- fez body: tapered, wider at the base -->
+  <path d="M13 50 18.5 19h27L51 50c-4 3.6-34 3.6-38 0Z" fill="url(#body)"/>
+  <!-- brim band -->
+  <path d="M13 50c4 3.6 34 3.6 38 0l.6 3.2c-4.4 4-34.8 4-39.2 0Z" fill="#9E1218"/>
+  <!-- top -->
+  <ellipse cx="32" cy="19" rx="13.5" ry="3.6" fill="#F05A5C"/>
+  <!-- stem and tassel -->
+  <path d="M30 18.4c0-3.4 7-3.6 11 .2 1.6 1.6 2.6 3.6 3 6.2" fill="none" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="44.2" cy="25.6" r="2.1" fill="#141414"/>
+  <path d="M42.4 26.6h3.6l2.4 16.4c-1.6 1.2-6.8 1.2-8.4 0Z" fill="#141414"/>
+</svg>
